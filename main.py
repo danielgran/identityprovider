@@ -17,7 +17,7 @@ ENABLE_PLAYGROUND = True
 
 app = Flask(__name__)
 
-app.config["SQLALCHEMY_DATABASE_URI"] = "mysql://root:penis@127.0.0.1/dbidentityprovider"
+app.config["SQLALCHEMY_DATABASE_URI"] = "mysql://root:supersecurepassword@127.0.0.1/dbidentityprovider"
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 app.config["pool_pre_ping"] = True
 app.debug = True
